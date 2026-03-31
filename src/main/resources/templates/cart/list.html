@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org" xmlns:layout="http://www.ultraq.net.nz/thymeleaf/layout"
+      layout:decorate="~{layout}">
+<head>
+    <meta charset="UTF-8">
+    <title>Shopping Cart</title>
+</head>
+<body>
+<div layout:fragment="content" class="container body-content">
+    <div th:if="${successMessage}" class="alert alert-success" th:text="${successMessage}"></div>
+    <div th:if="${errorMessage}" class="alert alert-danger" th:text="${errorMessage}"></div>
+
+    <div class="card shadow-sm">
+        <div class="card-body">
+            <div class="d-flex justify-content-between align-items-center mb-3 flex-wrap gap-2">
+                <h2 class="h5 mb-0">Shopping Cart</h2>
+                <a th:href="@{/products}" class="btn btn-outline-secondary btn-sm">Continue Shopping</a>
+            </div>
+
+            <div th:if="${#lists.isEmpty(cartItems)}" class="text-center text-muted py-4">
+                Giỏ hàng đang trống.
+            </div>
+
+            <div th:unless="${#lists.isEmpty(cartItems)}" class="table-responsive">
+                <table class="table align-middle">
+                    <thead>
+                    <tr>
+                        <th>Tên sản phẩm</th>
+                        <th>Giá</th>
+                        <th>Số lượng</th>
+                        <th>Thành tiền</th>
+                        <th></th>
+                    </tr>
+                    </thead>
+                    <tbody>
+                    <tr th:each="item : ${cartItems}">
+                        <td th:text="${item.product.name}"></td>
+                        <td th:text="${item.product.price}"></td>
+                        <td>
+                            <form th:action="@{'/cart/update/' + ${item.product.id}}" method="post" class="d-flex gap-2 align-items-center">
+                                <input type="number" name="quantity" min="1" class="form-control form-control-sm" style="width:90px;"
+                                       th:value="${item.quantity}">
+                                <button type="submit" class="btn btn-outline-primary btn-sm">Update</button>
+                            </form>
+                        </td>
+                        <td th:text="${item.lineTotal}"></td>
+                        <td>
+                            <form th:action="@{'/cart/remove/' + ${item.product.id}}" method="post" class="m-0">
+                                <button type="submit" class="btn btn-outline-danger btn-sm">Remove</button>
+                            </form>
+                        </td>
+                    </tr>
+                    </tbody>
+                </table>
+
+                <div class="d-flex justify-content-between align-items-center mt-3 flex-wrap gap-2">
+                    <strong>Tổng tiền: <span th:text="${cartTotal}"></span></strong>
+                    <form th:action="@{/order/checkout}" method="post" class="m-0">
+                        <button type="submit" class="btn btn-success">Checkout</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+</body>
+</html>

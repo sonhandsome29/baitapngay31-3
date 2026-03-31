@@ -1,0 +1,332 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ---------------------< com.example:sondeptraidemo >---------------------
+[INFO] Building sondeptraidemo 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> spring-boot:3.4.3:run (default-cli) > test-compile @ sondeptraidemo >>>
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ sondeptraidemo ---
+[INFO] Copying 2 resources from src\main\resources to target\classes
+[INFO] Copying 12 resources from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ sondeptraidemo ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ sondeptraidemo ---
+[INFO] Copying 1 resource from src\test\resources to target\test-classes
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ sondeptraidemo ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] <<< spring-boot:3.4.3:run (default-cli) < test-compile @ sondeptraidemo <<<
+[INFO] 
+[INFO] 
+[INFO] --- spring-boot:3.4.3:run (default-cli) @ sondeptraidemo ---
+[INFO] Attaching agents: []
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.4.3)
+
+2026-03-31T14:18:21.597+07:00  INFO 23448 --- [  restartedMain] c.e.s.SondeptraidemoApplication          : Starting SondeptraidemoApplication using Java 22.0.2 with PID 23448 (C:\demospingboots\baitapngay17thang3\target\classes started by admin in C:\demospingboots\baitapngay17thang3)
+2026-03-31T14:18:21.599+07:00  INFO 23448 --- [  restartedMain] c.e.s.SondeptraidemoApplication          : No active profile set, falling back to 1 default profile: "default"
+2026-03-31T14:18:21.755+07:00  INFO 23448 --- [  restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-03-31T14:18:21.756+07:00  INFO 23448 --- [  restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-03-31T14:18:22.203+07:00  INFO 23448 --- [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-03-31T14:18:22.251+07:00  INFO 23448 --- [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 41 ms. Found 5 JPA repository interfaces.
+2026-03-31T14:18:22.660+07:00  INFO 23448 --- [  restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-03-31T14:18:22.670+07:00  INFO 23448 --- [  restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-03-31T14:18:22.671+07:00  INFO 23448 --- [  restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.36]
+2026-03-31T14:18:22.702+07:00  INFO 23448 --- [  restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-03-31T14:18:22.703+07:00  INFO 23448 --- [  restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 947 ms
+2026-03-31T14:18:22.811+07:00  INFO 23448 --- [  restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-03-31T14:18:22.848+07:00  INFO 23448 --- [  restartedMain] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.8.Final
+2026-03-31T14:18:22.871+07:00  INFO 23448 --- [  restartedMain] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-03-31T14:18:23.044+07:00  INFO 23448 --- [  restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-03-31T14:18:23.064+07:00  INFO 23448 --- [  restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-03-31T14:18:23.186+07:00  INFO 23448 --- [  restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@6bf5dedc
+2026-03-31T14:18:23.188+07:00  INFO 23448 --- [  restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-03-31T14:18:23.226+07:00  WARN 23448 --- [  restartedMain] org.hibernate.dialect.Dialect            : HHH000511: The 5.5.5 version for [org.hibernate.dialect.MySQLDialect] is no longer supported, hence certain features may not work properly. The minimum supported version is 8.0.0. Check the community dialects project for available legacy versions.
+2026-03-31T14:18:23.242+07:00  INFO 23448 --- [  restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 5.5.5
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-03-31T14:18:23.984+07:00  INFO 23448 --- [  restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-03-31T14:18:24.062+07:00  INFO 23448 --- [  restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-03-31T14:18:24.223+07:00  INFO 23448 --- [  restartedMain] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-03-31T14:18:24.649+07:00  WARN 23448 --- [  restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-03-31T14:18:24.664+07:00  INFO 23448 --- [  restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name accountService
+2026-03-31T14:18:24.719+07:00  INFO 23448 --- [  restartedMain] o.s.b.a.w.s.WelcomePageHandlerMapping    : Adding welcome page template: index
+2026-03-31T14:18:25.098+07:00  INFO 23448 --- [  restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2026-03-31T14:18:25.123+07:00  INFO 23448 --- [  restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2026-03-31T14:18:25.130+07:00  INFO 23448 --- [  restartedMain] c.e.s.SondeptraidemoApplication          : Started SondeptraidemoApplication in 3.828 seconds (process running for 4.122)
+Hibernate: 
+    select
+        r1_0.id,
+        r1_0.name 
+    from
+        role r1_0 
+    where
+        r1_0.name=?
+Hibernate: 
+    select
+        r1_0.id,
+        r1_0.name 
+    from
+        role r1_0 
+    where
+        r1_0.name=?
+Hibernate: 
+    select
+        a1_0.id,
+        a1_0.login_name,
+        a1_0.password 
+    from
+        account a1_0 
+    where
+        a1_0.login_name=?
+Hibernate: 
+    select
+        r1_0.account_id,
+        r1_1.id,
+        r1_1.name 
+    from
+        account_role r1_0 
+    join
+        role r1_1 
+            on r1_1.id=r1_0.role_id 
+    where
+        r1_0.account_id=?
+Hibernate: 
+    select
+        a1_0.id,
+        a1_0.login_name,
+        a1_0.password,
+        r1_0.account_id,
+        r1_1.id,
+        r1_1.name 
+    from
+        account a1_0 
+    left join
+        account_role r1_0 
+            on a1_0.id=r1_0.account_id 
+    left join
+        role r1_1 
+            on r1_1.id=r1_0.role_id 
+    where
+        a1_0.id=?
+Hibernate: 
+    update
+        account 
+    set
+        login_name=?,
+        password=? 
+    where
+        id=?
+Hibernate: 
+    select
+        a1_0.id,
+        a1_0.login_name,
+        a1_0.password 
+    from
+        account a1_0 
+    where
+        a1_0.login_name=?
+Hibernate: 
+    select
+        r1_0.account_id,
+        r1_1.id,
+        r1_1.name 
+    from
+        account_role r1_0 
+    join
+        role r1_1 
+            on r1_1.id=r1_0.role_id 
+    where
+        r1_0.account_id=?
+Hibernate: 
+    select
+        a1_0.id,
+        a1_0.login_name,
+        a1_0.password,
+        r1_0.account_id,
+        r1_1.id,
+        r1_1.name 
+    from
+        account a1_0 
+    left join
+        account_role r1_0 
+            on a1_0.id=r1_0.account_id 
+    left join
+        role r1_1 
+            on r1_1.id=r1_0.role_id 
+    where
+        a1_0.id=?
+Hibernate: 
+    update
+        account 
+    set
+        login_name=?,
+        password=? 
+    where
+        id=?
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.name 
+    from
+        category c1_0 
+    where
+        upper(c1_0.name)=upper(?)
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.name 
+    from
+        category c1_0 
+    where
+        upper(c1_0.name)=upper(?)
+Hibernate: 
+    select
+        p1_0.id,
+        p1_0.category_id,
+        p1_0.image,
+        p1_0.name,
+        p1_0.price 
+    from
+        product p1_0 
+    where
+        upper(p1_0.name)=upper(?)
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.name 
+    from
+        category c1_0 
+    where
+        c1_0.id=?
+Hibernate: 
+    select
+        p1_0.id,
+        p1_0.category_id,
+        p1_0.image,
+        p1_0.name,
+        p1_0.price 
+    from
+        product p1_0 
+    where
+        upper(p1_0.name)=upper(?)
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.name 
+    from
+        category c1_0 
+    where
+        c1_0.id=?
+Hibernate: 
+    select
+        p1_0.id,
+        p1_0.category_id,
+        p1_0.image,
+        p1_0.name,
+        p1_0.price 
+    from
+        product p1_0 
+    where
+        upper(p1_0.name)=upper(?)
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.name 
+    from
+        category c1_0 
+    where
+        c1_0.id=?
+Hibernate: 
+    select
+        p1_0.id,
+        p1_0.category_id,
+        p1_0.image,
+        p1_0.name,
+        p1_0.price 
+    from
+        product p1_0 
+    where
+        upper(p1_0.name)=upper(?)
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.name 
+    from
+        category c1_0 
+    where
+        c1_0.id=?
+Hibernate: 
+    select
+        p1_0.id,
+        p1_0.category_id,
+        p1_0.image,
+        p1_0.name,
+        p1_0.price 
+    from
+        product p1_0 
+    where
+        upper(p1_0.name)=upper(?)
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.name 
+    from
+        category c1_0 
+    where
+        c1_0.id=?
+Hibernate: 
+    select
+        p1_0.id,
+        p1_0.category_id,
+        p1_0.image,
+        p1_0.name,
+        p1_0.price 
+    from
+        product p1_0 
+    where
+        upper(p1_0.name)=upper(?)
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.name 
+    from
+        category c1_0 
+    where
+        c1_0.id=?
+Hibernate: 
+    select
+        p1_0.id,
+        p1_0.category_id,
+        p1_0.image,
+        p1_0.name,
+        p1_0.price 
+    from
+        product p1_0 
+    where
+        upper(p1_0.name)=upper(?)
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.name 
+    from
+        category c1_0 
+    where
+        c1_0.id=?

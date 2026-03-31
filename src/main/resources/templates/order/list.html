@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org" xmlns:layout="http://www.ultraq.net.nz/thymeleaf/layout"
+      layout:decorate="~{layout}">
+<head>
+    <meta charset="UTF-8">
+    <title>Orders</title>
+</head>
+<body>
+<div layout:fragment="content" class="container body-content">
+    <div th:if="${successMessage}" class="alert alert-success" th:text="${successMessage}"></div>
+    <div th:if="${errorMessage}" class="alert alert-danger" th:text="${errorMessage}"></div>
+
+    <div class="card shadow-sm">
+        <div class="card-body">
+            <div class="d-flex justify-content-between align-items-center mb-3 flex-wrap gap-2">
+                <h2 class="h5 mb-0">Order History</h2>
+                <a th:href="@{/cart}" class="btn btn-outline-secondary btn-sm">Back to Cart</a>
+            </div>
+
+            <div th:if="${#lists.isEmpty(orders)}" class="text-center text-muted py-4">
+                Bạn chưa có đơn hàng nào.
+            </div>
+
+            <div th:each="order : ${orders}" class="border rounded p-3 mb-3 bg-light-subtle">
+                <div class="d-flex justify-content-between align-items-center mb-3 flex-wrap gap-2">
+                    <div>
+                        <strong>Mã đơn:</strong>
+                        <span th:text="${'#' + order.id}"></span>
+                    </div>
+                    <div>
+                        <strong>Thời gian:</strong>
+                        <span th:text="${#temporals.format(order.createdAt, 'dd/MM/yyyy HH:mm:ss')}"></span>
+                    </div>
+                    <div>
+                        <strong>Tổng tiền:</strong>
+                        <span th:text="${order.totalAmount}"></span>
+                    </div>
+                </div>
+
+                <div class="table-responsive">
+                    <table class="table table-sm mb-0 align-middle">
+                        <thead>
+                        <tr>
+                            <th>Tên sản phẩm</th>
+                            <th>Giá</th>
+                            <th>Số lượng</th>
+                            <th>Thành tiền</th>
+                        </tr>
+                        </thead>
+                        <tbody>
+                        <tr th:each="detail : ${order.orderDetails}">
+                            <td th:text="${detail.productName}"></td>
+                            <td th:text="${detail.unitPrice}"></td>
+                            <td th:text="${detail.quantity}"></td>
+                            <td th:text="${detail.lineTotal}"></td>
+                        </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+</body>
+</html>
